@@ -104,7 +104,7 @@ export default function Crud() {
                 <div className="lg:flex lg:ml-0 ml-5  justify-between items-center pt-3">
                     <h1 className="text-[28px] font-light font-medium">User List</h1>
 
-                    <div className="flex lg:gap-[40px] gap-30 lg:mt-0 mt-5">
+                    <div className="flex lg:gap-[40px] gap-24 lg:mt-0 mt-5">
                         <button
                             onClick={openAdd}
                             className="bg-[#2196F3] text-white w-[110px] p-[8px_10px] rounded-[4px] flex items-center justify-center font-medium gap-3"
